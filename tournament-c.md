@@ -10,6 +10,8 @@ Our annual division C invitational tournament will be held on Saturday, January 
 - [Tournament Schedule](https://docs.google.com/spreadsheets/d/1ZOuMyLP_jYNfz_KCiwyXte0LgWzjWjlHuJU5DUwoqTI/edit?usp=sharing)
 - [Campus Navigation Guide](https://docs.google.com/document/d/1R_RFHfk-lvR7lgtXqXSrGrKMA7oySEQc6s8_ZBQ35xQ/edit?usp=sharing)
 - [Suggested Hotel List](https://docs.google.com/document/d/1nc98xIQlhUGCGwltVQ6m2H8WHFbj4IiCm0822OlY1vM/edit?usp=sharing)
+- [Tournament Policies](https://docs.google.com/document/d/1-GtESrvVkX1h2JmZn4Y7CAPV0DNAtbHcXesDi1McPr4/edit?usp=sharing)
+- [Team Numbers](https://docs.google.com/spreadsheets/d/1N9RfsAz7l4OqBjpU8gkEhNJragGGd4oydl3Y6jcLOXo/edit?usp=sharing)
 
 ### Additional Events
 
