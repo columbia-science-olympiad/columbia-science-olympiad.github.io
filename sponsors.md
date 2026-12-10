@@ -12,6 +12,7 @@ layout: info
 ### Event Sponsors
 
 - Codebusters: Puzzle Baron
+- Rocks and Minerals: Ward's Science
 
 <br>
 

@@ -1,3 +1,10 @@
+# note to future webmasters:
+# in order to have the circle pictures on the website you need to crop all the images to be squares
+# usually i do it so that the face is in the middle 9th of the square
+# probably can get AI to do it eventually but seems like a pain to make sure it does it right
+# have fun! - amanda
+# P.S. HEIC files will not render, you should convert them to jpg or png
+
 - tds:
   name: 2027 Tournament President
   members:
@@ -15,7 +22,7 @@
         description: >
       - name: Karthik Mahakala
         year: 2029
-        image_name: profile_photo.jpg
+        image_name: karthik.jpg
         description: >
 
 - events:
@@ -23,12 +30,12 @@
   members:
       - name: Nicole Ni
         year: 2028
-        image_name: profile_photo.jpg
+        image_name: nicole.jpg
         description: >
 
       - name: Emma Jia
         year: 2029
-        image_name: profile_photo.jpg
+        image_name: emma.jpg
         description: >
 
       - name: Kaylee Fang
@@ -62,7 +69,7 @@
   members:
       - name: Heera Santhosh
         year: 2028
-        image_name: heera.jpg
+        image_name: heera.PNG
         description: >
 
 - grad-stud:
